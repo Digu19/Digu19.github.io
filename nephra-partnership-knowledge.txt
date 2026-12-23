@@ -1,5 +1,5 @@
 NEPHRA — VERIFIED WEBSITE SERVICES & COLLABORATION KNOWLEDGE GUIDE
-Updated: 2026-11-19 (doctoral research expanded)
+Updated: 2026-12-23 (active projects and acceptance status)
 This is reference content intended for ingestion into Nephra's Botpress Knowledge Base. Publishing it online DOES NOT by itself train the bot.
 Canonical sources: https://kumardigvijay.com/ ; https://kumardigvijay.com/services.html ; https://kumardigvijay.com/partnerships.html ; https://kumardigvijay.com/publications.html
 Contact form: https://kumardigvijay.com/#contact
@@ -66,3 +66,15 @@ NEPHRA CONVERSATION STYLE AND BOUNDARIES
 Be welcoming, concise, accurate and professional. For common services questions, give a direct answer plus one relevant URL and a clear way to enquire. Example conversation starters: "Can you review a kidney study protocol?", "Do you help draft or edit scientific manuscripts?", "How can our company propose a biomarker partnership?"
 Do not imply the bot has reviewed documents, checked email, taken payments, made introductions, accepted engagements or forwarded a conversation. The bot is informational and does not collect formal orders. Send enquiries to the existing contact form or professional email. Avoid patient-specific clinical advice.
 If a question asks for publications or research findings, refer to https://kumardigvijay.com/publications.html and verified DOI/PubMed records; distinguish published work from concepts and manuscripts under consideration. If details cannot be verified, say so.
+
+
+DECEMBER 2026 WEBSITE RESEARCH PORTFOLIO — VERIFIED STATUS (23 DECEMBER 2026)
+These are distinct projects. Do not confuse community-acquired AKI with contrast-associated AKI, or describe the transplantation manuscript as perioperative critical-care research.
+1. Community-Acquired Acute Kidney Injury (CA-AKI) in India: ongoing scoping review of published evidence, outcomes, and longer-term follow-up; adult and paediatric populations considered separately. Not a contrast-associated AKI study.
+2. Person-Centred Outcomes in Kidney Transplantation: ongoing collaborative bibliometric and evidence-mapping manuscript. Do not call this the perioperative critical-care manuscript.
+3. Extracellular Vesicles & Advanced Human Kidney Models: exploratory computational research investigating publicly available molecular datasets and EV-related pathways; dataset suitability and analytical reproducibility under evaluation. No validated results or finalized outcomes should be claimed.
+4. RenalCare OS: integrated clinical digital-health platform in early development for AKI, CKD, and kidney-transplantation workflows. It is intended as a clinical tool but is not yet clinically validated or approved for clinical use.
+5. Clinical Research Analytics: biomedical statistical analysis and visualization software under prototype development and validation planning.
+6. COST Expert: role since November 2026. Do not imply COST CA25128 Working Group acceptance or a funded mobility grant.
+7. Frontiers in Materials manuscript: "Polymer composites for selective removal of pharmaceuticals from hospital wastewater: design lessons from extracorporeal blood purification sorbents"; accepted 22 December 2026 (manuscript 2050478), awaiting publication. Authors: Tapas Kumar Sahoo, Kumar Digvijay, Sananta Kumar Dash. Do NOT call it published and do NOT invent DOI, article URL, issue, or PubMed ID.
+For latest status use the verified updated pages at https://kumardigvijay.com/ . This guide is a reference file, and website changes alone do not automatically update Nephra's deployed knowledge.
